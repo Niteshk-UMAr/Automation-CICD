@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-06-17T20:24:00 IST" name="Suite" finished-at="2025-06-17T20:25:07 IST" duration-ms="67320">
+    <groups>
+      <group name="ErrorHandling">
+        <method signature="ErrorValidationsTest.LoginErrorValidation()[pri:0, instance:Framework.Tests.ErrorValidationsTest@6a4f1a55]" name="LoginErrorValidation" class="Framework.Tests.ErrorValidationsTest"/>
+      </group> <!-- ErrorHandling -->
+      <group name="Purchase">
+        <method signature="SubmitOrderTest.submitOrder(java.util.HashMap)[pri:0, instance:Framework.Tests.SubmitOrderTest@45d84a20]" name="submitOrder" class="Framework.Tests.SubmitOrderTest"/>
+      </group> <!-- Purchase -->
+    </groups>
+    <test started-at="2025-06-17T20:24:00 IST" name="ErrorValidationsTest" finished-at="2025-06-17T20:24:37 IST" duration-ms="37434">
+      <class name="Framework.Tests.ErrorValidationsTest">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:Framework.Tests.ErrorValidationsTest@6a4f1a55]" started-at="2025-06-17T20:24:00 IST" name="launchApplication" finished-at="2025-06-17T20:24:06 IST" duration-ms="6008" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="LoginErrorValidation()[pri:0, instance:Framework.Tests.ErrorValidationsTest@6a4f1a55]" started-at="2025-06-17T20:24:06 IST" name="LoginErrorValidation" finished-at="2025-06-17T20:24:07 IST" duration-ms="1200" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginErrorValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Framework.Tests.ErrorValidationsTest@6a4f1a55]" started-at="2025-06-17T20:24:07 IST" name="tearDown" finished-at="2025-06-17T20:24:07 IST" duration-ms="88" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:Framework.Tests.ErrorValidationsTest@6a4f1a55]" started-at="2025-06-17T20:24:07 IST" name="launchApplication" finished-at="2025-06-17T20:24:11 IST" duration-ms="4072" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="ProductErrorValidation()[pri:0, instance:Framework.Tests.ErrorValidationsTest@6a4f1a55]" started-at="2025-06-17T20:24:11 IST" name="ProductErrorValidation" finished-at="2025-06-17T20:24:37 IST" duration-ms="25931" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ProductErrorValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Framework.Tests.ErrorValidationsTest@6a4f1a55]" started-at="2025-06-17T20:24:37 IST" name="tearDown" finished-at="2025-06-17T20:24:37 IST" duration-ms="80" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Framework.Tests.ErrorValidationsTest -->
+    </test> <!-- ErrorValidationsTest -->
+    <test started-at="2025-06-17T20:24:00 IST" name="SubmitOrderTest" finished-at="2025-06-17T20:25:07 IST" duration-ms="67320">
+      <class name="Framework.Tests.SubmitOrderTest">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:Framework.Tests.SubmitOrderTest@45d84a20]" started-at="2025-06-17T20:24:00 IST" name="launchApplication" finished-at="2025-06-17T20:24:06 IST" duration-ms="6085" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:Framework.Tests.SubmitOrderTest@45d84a20]" started-at="2025-06-17T20:24:06 IST" name="submitOrder" data-provider="getData" finished-at="2025-06-17T20:24:32 IST" duration-ms="25960" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Test@123, product=ZARA COAT 3, email=abdeveliers@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Framework.Tests.SubmitOrderTest@45d84a20]" started-at="2025-06-17T20:24:32 IST" name="tearDown" finished-at="2025-06-17T20:24:32 IST" duration-ms="130" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:Framework.Tests.SubmitOrderTest@45d84a20]" started-at="2025-06-17T20:24:32 IST" name="launchApplication" finished-at="2025-06-17T20:24:36 IST" duration-ms="3732" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:Framework.Tests.SubmitOrderTest@45d84a20]" started-at="2025-06-17T20:24:36 IST" name="submitOrder" data-provider="getData" finished-at="2025-06-17T20:25:01 IST" duration-ms="25722" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Test@123, product=ADIDAS ORIGINAL, email=msdhoni@yopmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Framework.Tests.SubmitOrderTest@45d84a20]" started-at="2025-06-17T20:25:01 IST" name="tearDown" finished-at="2025-06-17T20:25:02 IST" duration-ms="171" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:Framework.Tests.SubmitOrderTest@45d84a20]" started-at="2025-06-17T20:25:02 IST" name="launchApplication" finished-at="2025-06-17T20:25:06 IST" duration-ms="4316" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="OrderHistoryTest()[pri:0, instance:Framework.Tests.SubmitOrderTest@45d84a20]" started-at="2025-06-17T20:25:06 IST" name="OrderHistoryTest" finished-at="2025-06-17T20:25:07 IST" depends-on-methods="Framework.Tests.SubmitOrderTest.submitOrder" duration-ms="808" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- OrderHistoryTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Framework.Tests.SubmitOrderTest@45d84a20]" started-at="2025-06-17T20:25:07 IST" name="tearDown" finished-at="2025-06-17T20:25:07 IST" duration-ms="139" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Framework.Tests.SubmitOrderTest -->
+    </test> <!-- SubmitOrderTest -->
+  </suite> <!-- Suite -->
+</testng-results>
